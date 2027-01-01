@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>20 Stories</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #fff7e8; color: #333; }
+  .header { background: #7b2d26; color: white; text-align: center; padding: 28px 15px; }
+  .header h1 { margin: 0; font-size: 38px; }
+  .header p { margin: 8px 0 0; font-size: 17px; }
+  .stories { display: flex; flex-wrap: wrap; gap: 20px; padding: 24px; max-width: 1400px; margin: auto; }
+  .story { background: white; border: 1px solid #ead9c2; border-radius: 12px; overflow: hidden; box-shadow: 0 3px 10px rgba(0,0,0,0.10); }
+  .story img { width: 100%; height: 190px; object-fit: cover; display: block; }
+  .story h2 { margin: 15px 16px 5px; font-size: 21px; color: #7b2d26; }
+  .author { margin: 0 16px 10px; font-weight: bold; color: #c46a1b; }
+  .story p { margin: 0 16px 18px; line-height: 1.55; font-size: 15px; }
+  .footer { background: #7b2d26; color: white; text-align: center; padding: 16px; }
+
+  /* Large screen: 4 stories in one line */
+  .story { width: calc(25% - 15px); }
+
+  /* Medium screen: 3 stories in one line */
+  @media (max-width: 1024px) {
+    .story { width: calc(33.333% - 14px); }
+  }
+
+  /* Small screen: 2 stories in one line */
+  @media (max-width: 768px) {
+    .story { width: calc(50% - 10px); }
+  }
+
+  /* Mobile screen: 1 story in one line */
+  @media (max-width: 480px) {
+    .stories { padding: 15px; }
+    .story { width: 100%; }
+    .header h1 { font-size: 30px; }
+  }
+</style>
+</head>
+<body>
+  <div class="header">
+    <h1>20 Stories</h1>
+    <p>Short stories with title, author and image</p>
+  </div>
+
+  <div class="stories">
+    <div class="story">
+      <img src="https://picsum.photos/seed/story1/600/400" alt="The Little Lamp">
+      <h2>1. The Little Lamp</h2>
+      <p class="author">Author: Asha Patel</p>
+      <p>In a small village, Meera kept a little lamp near her window every night. One stormy evening, a lost traveller saw its light and found the road home. From that day, Meera understood that even a small light can help someone in darkness.</p>
+    </div>
+    <div class="story">
+      <img src="https://picsum.photos/seed/story2/600/400" alt="The Brave Sparrow">
+      <h2>2. The Brave Sparrow</h2>
+      <p class="author">Author: Rohan Shah</p>
+      <p>A tiny sparrow saw a cat moving towards its nest. Though she was afraid, she flew around and made loud sounds until the other birds came to help. The cat ran away, and the sparrow learned that courage does not depend on size.</p>
+    </div>
+    <div class="story">
+      <img src="https://picsum.photos/seed/story3/600/400" alt="The Honest Woodcutter">
+      <h2>3. The Honest Woodcutter</h2>
+      <p class="author">Author: Kiran Desai</p>
+      <p>A woodcutter dropped his axe into a deep river and began to cry. When he was offered a golden axe, he honestly said it was not his. His honesty was rewarded, and he returned home with his own axe and a happy heart.</p>
+    </div>
+    <div class="story">
+      <img src="https://picsum.photos/seed/story4/600/400" alt="The Magic Seed">
+      <h2>4. The Magic Seed</h2>
+      <p class="author">Author: Priya Mehta</p>
+      <p>Arjun planted a seed and watered it every day, but nothing grew for many weeks. He did not give up, and one morning a green shoot appeared. The plant taught him that good results need patience and regular effort.</p>
+    </div>
+    <div class="story">
+      <img src="https://picsum.photos/seed/story5/600/400" alt="The Kind Elephant">
+      <h2>5. The Kind Elephant</h2>
+      <p class="author">Author: Vikram Joshi</p>
+      <p>An elephant found a baby deer stuck in mud near the forest path. He gently pulled the deer out with his trunk and stayed until it could walk. All the animals praised the elephant for his kindness and strength.</p>
+    </div>
+    <div class="story">
+      <img src="https://picsum.photos/seed/story6/600/400" alt="The Clever Rabbit">
+      <h2>6. The Clever Rabbit</h2>
+      <p class="author">Author: Nisha Rao</p>
+      <p>A rabbit was chased by a fox through the forest. Instead of running straight, the rabbit turned into a narrow hole where the fox could not enter. The rabbit escaped safely because it used its mind at the right time.</p>
+    </div>
+    <div class="story">
+      <img src="https://picsum.photos/seed/story7/600/400" alt="The Lost Kite">
+      <h2>7. The Lost Kite</h2>
+      <p class="author">Author: Manav Patel</p>
+      <p>Kabir&#x27;s red kite flew away and landed on a tall tree. His friend climbed carefully and brought it down for him. Kabir shared his kite with his friend, and both enjoyed flying it together in the evening sky.</p>
+    </div>
+    <div class="story">
+      <img src="https://picsum.photos/seed/story8/600/400" alt="The Singing River">
+      <h2>8. The Singing River</h2>
+      <p class="author">Author: Anita Shah</p>
+      <p>A river flowed through hills, fields and villages, singing a soft song over the stones. Farmers, birds and children all loved its water. The river reminded everyone that nature gives happiness when we protect it.</p>
+    </div>
+    <div class="story">
+      <img src="https://picsum.photos/seed/story9/600/400" alt="The Old Clock">
+      <h2>9. The Old Clock</h2>
+      <p class="author">Author: Suresh Kumar</p>
+      <p>An old clock in a railway station stopped one morning, and many people became late. A young mechanic repaired it with care and patience. When the clock started again, everyone understood the value of time.</p>
+    </div>
+    <div class="story">
+      <img src="https://picsum.photos/seed/story10/600/400" alt="The Helpful Ant">
+      <h2>10. The Helpful Ant</h2>
+      <p class="author">Author: Divya Nair</p>
+      <p>A grasshopper laughed at an ant that worked all summer to store food. When winter came, the grasshopper had nothing to eat. The kind ant shared some food, and the grasshopper promised to work hard in the future.</p>
+    </div>
+    <div class="story">
+      <img src="https://picsum.photos/seed/story11/600/400" alt="The Golden Fish">
+      <h2>11. The Golden Fish</h2>
+      <p class="author">Author: Arvind Mehta</p>
+      <p>A fisherman caught a golden fish that asked to be set free. He released it without asking for anything in return. Later, his nets filled with fish, and he believed that kindness always returns in some way.</p>
+    </div>
+    <div class="story">
+      <img src="https://picsum.photos/seed/story12/600/400" alt="The Mountain Path">
+      <h2>12. The Mountain Path</h2>
+      <p class="author">Author: Kavita Joshi</p>
+      <p>Two friends climbed a mountain to see the sunrise. The path was difficult, but they encouraged each other at every step. When they reached the top, the beautiful view made their hard work worthwhile.</p>
+    </div>
+    <div class="story">
+      <img src="https://picsum.photos/seed/story13/600/400" alt="The Talking Tree">
+      <h2>13. The Talking Tree</h2>
+      <p class="author">Author: Rahul Verma</p>
+      <p>Children loved playing under a big banyan tree in their village. The tree gave shade in summer and shelter to many birds. The children promised to plant more trees and keep their village green.</p>
+    </div>
+    <div class="story">
+      <img src="https://picsum.photos/seed/story14/600/400" alt="The Smart Farmer">
+      <h2>14. The Smart Farmer</h2>
+      <p class="author">Author: Meena Patel</p>
+      <p>A farmer noticed that his crops needed less water when he covered the soil with dry leaves. He tried the method in his whole field and saved water during summer. Other farmers learned the idea from him.</p>
+    </div>
+    <div class="story">
+      <img src="https://picsum.photos/seed/story15/600/400" alt="The Night Train">
+      <h2>15. The Night Train</h2>
+      <p class="author">Author: Imran Khan</p>
+      <p>A young girl travelled by train at night and watched lights shining in distant towns. She imagined stories about the people living there. By morning, she reached her grandmother&#x27;s home with a notebook full of ideas.</p>
+    </div>
+    <div class="story">
+      <img src="https://picsum.photos/seed/story16/600/400" alt="The Little Boat">
+      <h2>16. The Little Boat</h2>
+      <p class="author">Author: Sara Thomas</p>
+      <p>A small boat carried people across a river every day. During heavy rain, the boatman waited until the water became calm before starting. His patience kept everyone safe and earned their trust.</p>
+    </div>
+    <div class="story">
+      <img src="https://picsum.photos/seed/story17/600/400" alt="The Rainbow Village">
+      <h2>17. The Rainbow Village</h2>
+      <p class="author">Author: Neha Desai</p>
+      <p>After heavy rain, a bright rainbow appeared over a village. Children ran outside to see its colours, and elders smiled at their joy. The rainbow reminded the village that happiness often comes after difficult days.</p>
+    </div>
+    <div class="story">
+      <img src="https://picsum.photos/seed/story18/600/400" alt="The Book of Dreams">
+      <h2>18. The Book of Dreams</h2>
+      <p class="author">Author: Aditya Shah</p>
+      <p>A student found an old book in the school library with stories of inventors and explorers. Reading it every day inspired him to build a small robot. He learned that books can open doors to new dreams.</p>
+    </div>
+    <div class="story">
+      <img src="https://picsum.photos/seed/story19/600/400" alt="The Friendly Postman">
+      <h2>19. The Friendly Postman</h2>
+      <p class="author">Author: Lata Rao</p>
+      <p>A postman delivered letters to every house in his town with a smile. When an old woman could not read her son&#x27;s letter, he read it to her kindly. His small act made her day special.</p>
+    </div>
+    <div class="story">
+      <img src="https://picsum.photos/seed/story20/600/400" alt="The Final Race">
+      <h2>20. The Final Race</h2>
+      <p class="author">Author: Varun Singh</p>
+      <p>A slow tortoise joined a race against a fast rabbit. The rabbit slept on the way, but the tortoise kept walking without stopping. The tortoise reached the finish line first and proved that steady effort wins.</p>
+    </div>
+  </div>
+
+  <div class="footer">20 Stories Web Page</div>
+</body>
+</html>

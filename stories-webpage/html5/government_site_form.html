@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Web Development Course Registration</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f3f5f8;
+      color: #172333;
+      line-height: 1.5;
+    }
+
+    header {
+      background: #12365a;
+      color: white;
+      padding: 22px;
+      text-align: center;
+    }
+
+    header h1 { margin: 0; font-size: 26px; }
+
+    main {
+      max-width: 760px;
+      margin: 28px auto;
+      padding: 24px;
+      background: white;
+      border: 1px solid #d5dce4;
+      border-radius: 10px;
+    }
+
+    h2 { color: #12365a; margin-top: 0; }
+
+    fieldset {
+      border: 1px solid #c8d2dd;
+      border-radius: 6px;
+      padding: 18px;
+      margin: 20px 0;
+    }
+
+    legend {
+      font-weight: bold;
+      color: #12365a;
+      padding: 0 8px;
+    }
+
+    label {
+      display: block;
+      font-weight: bold;
+      margin: 12px 0 5px;
+    }
+
+    input:not([type="checkbox"]), select, textarea {
+      width: 100%;
+      padding: 11px;
+      border: 1px solid #8796a5;
+      border-radius: 5px;
+      font: inherit;
+      background: white;
+      color: inherit;
+    }
+
+    input:focus, select:focus, textarea:focus, button:focus-visible {
+      outline: 3px solid #efb52f;
+      outline-offset: 2px;
+    }
+
+    .required { color: #a32222; }
+
+    .consent {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      font-weight: normal;
+    }
+
+    .consent input {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+
+    button {
+      background: #12365a;
+      color: white;
+      border: 0;
+      border-radius: 5px;
+      padding: 13px 22px;
+      font: inherit;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover { background: #204d79; }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      color: #46566a;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Skills Development Portal</h1>
+    <p>Web Development Training Programme</p>
+  </header>
+
+  <main>
+    <h2>Candidate Registration Form</h2>
+    <p>Apply for web development classes. Fields marked * are required.</p>
+
+    <!-- Replace /applications with the site's secure submission endpoint. -->
+    <form action="/applications" method="post">
+
+      <fieldset>
+        <legend>Personal Details</legend>
+
+        <label for="fullname">Full Name <span class="required">*</span></label>
+        <input type="text" id="fullname" name="fullname"
+               autocomplete="name" maxlength="120" required>
+
+        <label for="email">Email Address <span class="required">*</span></label>
+        <input type="email" id="email" name="email"
+               autocomplete="email" maxlength="254" required>
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone"
+               autocomplete="tel" maxlength="30">
+
+        <label for="city">City or District <span class="required">*</span></label>
+        <input type="text" id="city" name="city"
+               autocomplete="address-level2" maxlength="100" required>
+      </fieldset>
+
+      <fieldset>
+        <legend>Educational Details</legend>
+
+        <label for="education">Highest Education Level <span class="required">*</span></label>
+        <select id="education" name="education" required>
+          <option value="">Select education level</option>
+          <option value="school">School Student</option>
+          <option value="secondary">Secondary School Completed</option>
+          <option value="higher-secondary">Higher Secondary Completed</option>
+          <option value="diploma">Diploma</option>
+          <option value="undergraduate">Undergraduate</option>
+          <option value="graduate">Graduate</option>
+          <option value="postgraduate">Postgraduate</option>
+          <option value="other">Other</option>
+        </select>
+
+        <label for="institution">School or Institution</label>
+        <input type="text" id="institution" name="institution" maxlength="150">
+      </fieldset>
+
+      <fieldset>
+        <legend>Course Preferences</legend>
+
+        <label for="course">Preferred Course <span class="required">*</span></label>
+        <select id="course" name="course" required>
+          <option value="">Select a course</option>
+          <option value="html-css">HTML and CSS</option>
+          <option value="javascript">JavaScript</option>
+          <option value="frontend">Frontend Web Development</option>
+          <option value="backend">Backend Web Development</option>
+          <option value="full-stack">Full Stack Web Development</option>
+        </select>
+
+        <label for="experience">Experience Level <span class="required">*</span></label>
+        <select id="experience" name="experience" required>
+          <option value="">Select experience level</option>
+          <option value="beginner">Beginner</option>
+          <option value="intermediate">Intermediate</option>
+          <option value="advanced">Advanced</option>
+        </select>
+
+        <label for="mode">Class Mode <span class="required">*</span></label>
+        <select id="mode" name="mode" required>
+          <option value="">Select class mode</option>
+          <option value="online">Online</option>
+          <option value="offline">In Person</option>
+          <option value="hybrid">Hybrid</option>
+        </select>
+
+        <label for="batch">Preferred Schedule</label>
+        <select id="batch" name="batch">
+          <option value="">No preference</option>
+          <option value="morning">Morning</option>
+          <option value="afternoon">Afternoon</option>
+          <option value="evening">Evening</option>
+          <option value="weekend">Weekend</option>
+        </select>
+
+        <label for="reason">Why do you want to join?</label>
+        <textarea id="reason" name="reason" rows="4" maxlength="1000"
+                  placeholder="Briefly describe your learning goals."></textarea>
+      </fieldset>
+
+      <fieldset>
+        <legend>Declaration</legend>
+        <label class="consent" for="declaration">
+          <input type="checkbox" id="declaration" name="declaration"
+                 value="confirmed" required>
+          <span>I confirm that the information provided is accurate.
+            <span class="required">*</span>
+          </span>
+        </label>
+      </fieldset>
+
+      <button type="submit">Submit Registration</button>
+    </form>
+  </main>
+
+  <footer>
+    Web Development Training Programme
+  </footer>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body bgcolor="#fdf6ec">
+
+    <center>
+        <h1 style="color: #800000;"><u>Student Registration Form</u></h1>
+
+        <form action="#" method="get">
+            <fieldset style="width: 500px; background-color: #ffffff; border: 2px solid #800000;">
+                <legend align="center"><b style="color: #800000;">&nbsp; Student Details &nbsp;</b></legend>
+
+                <table cellpadding="8" cellspacing="0" width="100%">
+                    <!-- Name -->
+                    <tr>
+                        <td><b>Name:</b></td>
+                        <td><input type="text" name="name" placeholder="Type your name" required></td>
+                    </tr>
+
+                    <!-- Password -->
+                    <tr>
+                        <td><b>Password:</b></td>
+                        <td><input type="password" name="password" placeholder="Type your password" required></td>
+                    </tr>
+
+                    <!-- Email -->
+                    <tr>
+                        <td><b>Email:</b></td>
+                        <td><input type="email" name="email" placeholder="Type your email" required></td>
+                    </tr>
+
+                    <!-- Number (No required) -->
+                    <tr>
+                        <td><b>Number:</b></td>
+                        <td><input type="tel" name="number" placeholder="Enter your phone number"></td>
+                    </tr>
+
+                    <!-- Age -->
+                    <tr>
+                        <td><b>Age:</b></td>
+                        <td><input type="number" name="age" min="10" max="100" placeholder="Enter your age"></td>
+                    </tr>
+
+                    <!-- Date (No placeholder) -->
+                    <tr>
+                        <td><b>Date:</b></td>
+                        <td><input type="date" name="date"></td>
+                    </tr>
+
+                    <!-- Time -->
+                    <tr>
+                        <td><b>Time:</b></td>
+                        <td><input type="time" name="time"></td>
+                    </tr>
+
+                    <!-- Favorite Colour -->
+                    <tr>
+                        <td><b>Favorite Colour:</b></td>
+                        <td><input type="color" name="favcolor"></td>
+                    </tr>
+
+                    <!-- Marks Range Slider -->
+                    <tr>
+                        <td><b>Marks:</b></td>
+                        <td>
+                            <input type="range" name="marks" min="0" max="100" value="50" step="5" oninput="marksvalue.value=this.value">
+                            <b><output id="marksvalue">50</output></b>
+                        </td>
+                    </tr>
+
+                    <!-- Photo Upload -->
+                    <tr>
+                        <td><b>Photo:</b></td>
+                        <td><input type="file" name="photo"></td>
+                    </tr>
+
+                    <!-- Website URL -->
+                    <tr>
+                        <td><b>Website:</b></td>
+                        <td><input type="url" name="website" value="https://www.easylearn.com"></td>
+                    </tr>
+
+                    <!-- Search Box -->
+                    <tr>
+                        <td><b>Search:</b></td>
+                        <td><input type="search" name="search" placeholder="Search here"></td>
+                    </tr>
+
+                    <!-- Gender (Radio Buttons) -->
+                    <tr>
+                        <td><b>Select Gender:</b></td>
+                        <td>
+                            <label><input type="radio" name="gender" value="male" checked> Male</label>
+                            &nbsp;&nbsp;
+                            <label><input type="radio" name="gender" value="female"> Female</label>
+                        </td>
+                    </tr>
+
+                    <!-- Courses (Checkboxes) -->
+                    <tr>
+                        <td valign="top"><b>Select Your Courses:</b></td>
+                        <td>
+                            <label><input type="checkbox" name="courses" value="BCA" checked> BCA</label><br>
+                            <label><input type="checkbox" name="courses" value="BBA"> BBA</label><br>
+                            <label><input type="checkbox" name="courses" value="BSc IT"> BSc IT</label><br>
+                            <label><input type="checkbox" name="courses" value="MCA"> MCA</label>
+                        </td>
+                    </tr>
+
+                    <!-- Terms Checkbox -->
+                    <tr>
+                        <td colspan="2" align="center">
+                            <hr color="#800000">
+                            <label>
+                                <input type="checkbox" name="terms" value="agree" required> 
+                                <b>I agree that all the above information is correct.</b>
+                            </label>
+                        </td>
+                    </tr>
+
+                    <!-- Buttons -->
+                    <tr>
+                        <td colspan="2" align="center">
+                            <br>
+                            <input type="submit" value="Submit Form">
+                            &nbsp;&nbsp;&nbsp;
+                            <input type="reset" value="Reset">
+                        </td>
+                    </tr>
+                </table>
+            </fieldset>
+        </form>
+    </center>
+
+</body>
+</html>

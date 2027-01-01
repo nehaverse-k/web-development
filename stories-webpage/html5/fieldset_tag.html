@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Course Selection Form</title>
+</head>
+<body>
+  <form action="" method="get">
+    <fieldset>
+      <legend>Select Courses</legend>
+
+      <label for="courses">Choose a course:</label>
+      <select id="courses" name="Your selected course is" required>
+        <option value="">-- Select a course --</option>
+
+        <optgroup label="1. Basic">
+          <option value="BCA">BCA</option>
+          <option value="B.Tech">B.Tech</option>
+        </optgroup>
+
+        <optgroup label="2. Advance">
+          <option value="MCA">MCA</option>
+          <option value="M.Tech">M.Tech</option>
+        </optgroup>
+      </select>
+    </fieldset>
+
+    <br>
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
