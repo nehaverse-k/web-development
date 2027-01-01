@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Candidate Registration - Web Development Classes</title>
+</head>
+<body bgcolor="#f5e6e8" text="#2d0c10">
+
+    <br>
+    <center>
+        <table width="520" cellpadding="24" cellspacing="0" border="0" bgcolor="#fffafb">
+            
+            <tr bgcolor="#5c0a16">
+                <td align="center">
+                    <font face="Arial, sans-serif" color="#f2c4cb" size="2">
+                        <b>GOVERNMENT SKILL DEVELOPMENT PORTAL</b>
+                    </font>
+                    <br><br>
+                    <font face="Arial, sans-serif" color="#ffffff" size="5">
+                        <b>Web Development Classes</b>
+                    </font>
+                    <br>
+                    <font face="Arial, sans-serif" color="#f7dde0" size="2">
+                        Candidate Registration Form
+                    </font>
+                </td>
+            </tr>
+
+            <!-- Accent Strip (Medium Cherry Shade) -->
+            <tr bgcolor="#8c1626">
+                <td height="4" cellpadding="0"></td>
+            </tr>
+
+            <!-- Form Body -->
+            <tr>
+                <td>
+                    <form action="#" method="post" onsubmit="alert('Application submitted successfully!'); return false;">
+                        <font face="Arial, sans-serif" size="2" color="#3d1217">
+
+                            <table width="100%" cellpadding="8" cellspacing="0" border="0">
+                                <tr>
+                                    <td colspan="2">
+                                        <b>Full Name *</b><br>
+                                        <input type="text" name="name" size="55" placeholder="Enter your full name" required>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td width="50%">
+                                        <b>Date of Birth *</b><br>
+                                        <input type="date" name="dob" required>
+                                    </td>
+                                    <td width="50%">
+                                        <b>Gender *</b><br>
+                                        <input type="radio" id="male" name="gender" value="male" required>
+                                        <label for="male">Male</label>
+                                        <input type="radio" id="female" name="gender" value="female">
+                                        <label for="female">Female</label>
+                                        <input type="radio" id="other" name="gender" value="other">
+                                        <label for="other">Other</label>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <b>Email Address *</b><br>
+                                        <input type="email" name="email" size="24" placeholder="you@example.com" required>
+                                    </td>
+                                    <td>
+                                        <b>Phone Number *</b><br>
+                                        <input type="tel" name="phone" size="24" placeholder="10-digit number" required>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <b>Qualification *</b><br>
+                                        <select name="qualification" required>
+                                            <option value="">-- Select --</option>
+                                            <option value="10th">10th Pass</option>
+                                            <option value="12th">12th Pass</option>
+                                            <option value="diploma">Diploma</option>
+                                            <option value="graduate">Graduate</option>
+                                        </select>
+                                    </td>
+                                    <td>
+                                        <b>Preferred Batch *</b><br>
+                                        <select name="batch" required>
+                                            <option value="">-- Select --</option>
+                                            <option value="morning">Morning (9 AM - 12 PM)</option>
+                                            <option value="afternoon">Afternoon (2 PM - 5 PM)</option>
+                                            <option value="evening">Evening (6 PM - 9 PM)</option>
+                                        </select>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td colspan="2">
+                                        <b>Address</b><br>
+                                        <textarea name="address" rows="3" cols="52" placeholder="Enter your full address"></textarea>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td colspan="2">
+                                        <hr color="#e8c8cc" size="1">
+                                        <input type="checkbox" id="agree" name="agree" required>
+                                        <label for="agree">I confirm that all details provided above are accurate.</label>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td colspan="2" align="center">
+                                        <br>
+                                        <input type="submit" value="   Submit Application   ">
+                                        &nbsp;&nbsp;&nbsp;
+                                        <input type="reset" value="   Reset Form   ">
+                                    </td>
+                                </tr>
+                            </table>
+
+                        </font>
+                    </form>
+                </td>
+            </tr>
+
+            <!-- Footer (Light Cherry Shade) -->
+            <tr bgcolor="#f5e1e4">
+                <td align="center">
+                    <font face="Arial, sans-serif" size="1" color="#5c0a16">
+                        &copy; 2026 Government Skill Development Portal. All rights reserved.
+                    </font>
+                </td>
+            </tr>
+        </table>
+    </center>
+    <br>
+
+</body>
+</html>

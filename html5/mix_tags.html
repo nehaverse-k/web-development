@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Universal Knowledge Hub — HTML Tags Showcase</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    /* Base typography & smooth scrolling */
+    html {
+      scroll-behavior: smooth;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+
+    /* Tag Inspector badge styling */
+    .tag-demo-box {
+      position: relative;
+    }
+
+    .tag-badge {
+      display: none;
+      position: absolute;
+      top: -0.65rem;
+      left: 0.75rem;
+      background: #0f172a;
+      color: #38bdf8;
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.7rem;
+      font-weight: 600;
+      padding: 0.1rem 0.45rem;
+      border-radius: 0.375rem;
+      z-index: 20;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.18);
+      pointer-events: none;
+    }
+
+    body.show-tags .tag-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+    }
+
+    body.show-tags .tag-demo-box {
+      outline: 1.5px dashed rgba(37, 99, 235, 0.55);
+      outline-offset: 2px;
+    }
+
+    /* Subtle marquee animation for accessible smooth motion */
+    marquee {
+      display: block;
+      width: 100%;
+    }
+  </style>
+</head>
+<body class="bg-slate-100 text-slate-800 antialiased selection:bg-blue-600 selection:text-white">
+
+  <!-- HEADER -->
+  <header class="tag-demo-box bg-gradient-to-r from-slate-950 via-blue-900 to-blue-700 text-white shadow-lg">
+    <span class="tag-badge">&lt;header&gt;</span>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-5 text-center">
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight">
+        Universal Knowledge Hub
+      </h1>
+      <p class="mt-2 text-blue-100 text-sm sm:text-base max-w-2xl mx-auto">
+        An Interactive Educational HTML Showcase Webpage — Classic &amp; Semantic Tags in Action
+      </p>
+
+      <!-- NAVIGATION -->
+      <nav aria-label="Primary Navigation" class="tag-demo-box mt-6 inline-flex flex-wrap items-center justify-center gap-1 sm:gap-2 bg-slate-950/40 backdrop-blur border border-white/15 p-1.5 rounded-2xl">
+        <span class="tag-badge">&lt;nav&gt;</span>
+        <a href="#highlights" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium bg-white text-slate-900 shadow-sm transition">Home</a>
+        <a href="#articles" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium text-blue-100 hover:bg-white/15 transition">Articles</a>
+        <a href="#multimedia" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium text-blue-100 hover:bg-white/15 transition">Multimedia</a>
+        <a href="#survey" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium text-blue-100 hover:bg-white/15 transition">Interactive Form</a>
+        <a href="#faq" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium text-blue-100 hover:bg-white/15 transition">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MARQUEE BANNER + TAG INSPECTOR TOOLBAR -->
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-5">
+    <div class="flex flex-col lg:flex-row items-stretch lg:items-center gap-3">
+      <div class="tag-demo-box flex-1 bg-amber-100 border border-amber-300 text-amber-950 rounded-2xl px-4 py-2.5 shadow-sm overflow-hidden">
+        <span class="tag-badge">&lt;marquee&gt;</span>
+        <marquee behavior="scroll" direction="left" scrollamount="4" class="text-xs sm:text-sm font-medium">
+          Welcome to the HTML Demonstration Hub! Featuring &lt;audio&gt;, &lt;table&gt;, &lt;ul&gt;/&lt;ol&gt; lists, &lt;form&gt;, &lt;datalist&gt;, &lt;embed&gt;, &lt;iframe&gt;, &lt;figure&gt;, &lt;details&gt;/&lt;summary&gt;, and formatting tags.
+        </marquee>
+      </div>
+
+      <button
+        id="toggleTagsBtn"
+        type="button"
+        aria-pressed="false"
+        class="shrink-0 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-2xl bg-slate-900 hover:bg-slate-800 active:scale-[0.99] text-white text-xs sm:text-sm font-semibold shadow-sm transition cursor-pointer"
+      >
+        <span class="inline-block w-2.5 h-2.5 rounded-full bg-sky-400"></span>
+        <span>Inspect HTML Tags: OFF</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT GRID -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+    <!-- LEFT COLUMN (8 cols) -->
+    <div class="lg:col-span-8 space-y-6">
+
+      <!-- SECTION: INTRODUCTION & KEY HIGHLIGHTS -->
+      <section id="highlights" class="tag-demo-box bg-white rounded-2xl border border-slate-200/90 shadow-sm p-5 sm:p-6">
+        <span class="tag-badge">&lt;section&gt;</span>
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+          <div class="md:col-span-7 space-y-3">
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900">
+              Introduction &amp; Key Highlights
+            </h2>
+
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+              This webpage showcases classic and modern typography with
+              <strong class="font-bold text-slate-900">&lt;strong&gt; / &lt;b&gt; bold</strong>,
+              <em class="italic text-slate-900">&lt;em&gt; / &lt;i&gt; italic</em>, and
+              <u class="underline decoration-blue-500 underline-offset-2">&lt;u&gt; underline</u>
+              formatting.
+            </p>
+
+            <div class="tag-demo-box bg-slate-50 border border-slate-200 rounded-xl p-3 text-sm">
+              <span class="tag-badge">&lt;font&gt; &amp; &lt;span&gt;</span>
+              <font color="#1d4ed8" face="Georgia, serif" size="3">
+                Legacy <span class="font-semibold text-slate-900">&lt;font&gt;</span> styling remains supported in browsers,
+              </font>
+              <br class="my-1" />
+              <span class="text-slate-500 text-xs">
+                paired with <span class="px-1.5 py-0.5 rounded bg-blue-100 text-blue-800 font-mono">&lt;span&gt;</span> and line breaks (<span class="font-mono">&lt;br&gt;</span>).
+              </span>
+            </div>
+
+            <hr class="tag-demo-box border-slate-200 my-3" />
+
+            <p class="text-xs sm:text-sm text-slate-500">
+              Toggle <strong class="text-slate-700">Inspect HTML Tags</strong> above to overlay semantic and classic tag labels across the entire document.
+            </p>
+          </div>
+
+          <!-- FIGURE & FIGCAPTION -->
+          <figure class="tag-demo-box md:col-span-5 bg-slate-50 border border-slate-200 rounded-2xl p-3">
+            <span class="tag-badge">&lt;figure&gt;</span>
+            <img
+              src="https://placehold.co/640x420/0f172a/38bdf8?text=Semantic+HTML+Workspace"
+              onerror="this.onerror=null;this.src='https://placehold.co/640x420/1e293b/f8fafc?text=Image+Fallback';"
+              alt="Digital development workspace showcasing semantic web architecture"
+              class="w-full h-44 object-cover rounded-xl border border-slate-200"
+            />
+            <figcaption class="mt-2.5 text-xs text-slate-600 leading-snug">
+              <strong class="text-slate-800">Figure 1:</strong> Digital development workspace showcasing semantic web architecture.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ARTICLE: EDUCATIONAL ARTICLES & TABLE -->
+      <article id="articles" class="tag-demo-box bg-white rounded-2xl border border-slate-200/90 shadow-sm p-5 sm:p-6 space-y-6">
+        <span class="tag-badge">&lt;article&gt;</span>
+
+        <div>
+          <div class="flex flex-wrap items-baseline justify-between gap-2">
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900">
+              Educational Articles
+            </h2>
+            <time datetime="2026-12-30" class="text-xs font-medium text-slate-500 bg-slate-100 px-2.5 py-1 rounded-full">
+              Published: Dec 30, 2026
+            </time>
+          </div>
+          <h3 class="mt-2 text-base sm:text-lg font-semibold text-blue-900">
+            The Evolution of Web Standards
+          </h3>
+          <p class="mt-1 text-sm text-slate-600">
+            HTML evolved from simple document markup into a rich application platform while preserving backward compatibility.
+          </p>
+        </div>
+
+        <!-- UNORDERED & ORDERED LISTS -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="tag-demo-box bg-slate-50 border border-slate-200 rounded-xl p-4">
+            <span class="tag-badge">&lt;ul&gt;</span>
+            <h4 class="text-sm font-semibold text-slate-900 mb-2">Unordered List Highlights</h4>
+            <ul class="list-disc list-inside space-y-1.5 text-sm text-slate-700">
+              <li>Semantic landmarks improve accessibility</li>
+              <li>Clean separation of structure &amp; style</li>
+              <li>Native form controls reduce JavaScript</li>
+            </ul>
+          </div>
+
+          <div class="tag-demo-box bg-slate-50 border border-slate-200 rounded-xl p-4">
+            <span class="tag-badge">&lt;ol&gt;</span>
+            <h4 class="text-sm font-semibold text-slate-900 mb-2">Ordered Learning Steps</h4>
+            <ol class="list-decimal list-inside space-y-1.5 text-sm text-slate-700">
+              <li>Outline document sections &amp; headings</li>
+              <li>Add structured tables and lists</li>
+              <li>Embed media and validate inputs</li>
+            </ol>
+          </div>
+        </div>
+
+        <!-- STRUCTURED DATA TABLE -->
+        <div class="tag-demo-box">
+          <span class="tag-badge">&lt;table&gt;</span>
+          <h3 class="text-base sm:text-lg font-bold text-slate-900 mb-3">
+            Structured Data Showcase
+          </h3>
+          <div class="overflow-x-auto rounded-xl border border-slate-200">
+            <table class="w-full text-left border-collapse text-sm">
+              <thead class="bg-slate-900 text-white">
+                <tr>
+                  <th class="py-3 px-4 font-semibold">Feature</th>
+                  <th class="py-3 px-4 font-semibold">Tag Used</th>
+                  <th class="py-3 px-4 font-semibold">Primary Purpose</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 bg-white">
+                <tr class="hover:bg-slate-50">
+                  <td class="py-3 px-4 font-medium text-slate-900">Audio</td>
+                  <td class="py-3 px-4 font-mono text-xs text-blue-700">&lt;audio&gt;</td>
+                  <td class="py-3 px-4 text-slate-600">Plays sound clips and synthesized audio streams.</td>
+                </tr>
+                <tr class="hover:bg-slate-50">
+                  <td class="py-3 px-4 font-medium text-slate-900">Tables</td>
+                  <td class="py-3 px-4 font-mono text-xs text-blue-700">&lt;table&gt;</td>
+                  <td class="py-3 px-4 text-slate-600">Organizes tabular rows and columns clearly.</td>
+                </tr>
+                <tr class="hover:bg-slate-50">
+                  <td class="py-3 px-4 font-medium text-slate-900">Forms</td>
+                  <td class="py-3 px-4 font-mono text-xs text-blue-700">&lt;form&gt;</td>
+                  <td class="py-3 px-4 text-slate-600">Collects user inputs, dates, and autocomplete choices.</td>
+                </tr>
+                <tr class="hover:bg-slate-50">
+                  <td class="py-3 px-4 font-medium text-slate-900">Embedded Media</td>
+                  <td class="py-3 px-4 font-mono text-xs text-blue-700">&lt;embed&gt; / &lt;iframe&gt;</td>
+                  <td class="py-3 px-4 text-slate-600">Integrates external documents, PDFs, and nested frames.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </article>
+
+      <!-- SECTION: MULTIMEDIA & EXTERNAL CONTENT -->
+      <section id="multimedia" class="tag-demo-box bg-white rounded-2xl border border-slate-200/90 shadow-sm p-5 sm:p-6 space-y-5">
+        <span class="tag-badge">&lt;section&gt;</span>
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900">
+          Multimedia &amp; External Content
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <!-- AUDIO PLAYER + SYNTH FALLBACK -->
+          <div class="tag-demo-box bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col justify-between gap-3">
+            <span class="tag-badge">&lt;audio&gt;</span>
+            <div>
+              <h3 class="text-sm font-semibold text-slate-900">Audio Element</h3>
+              <p class="text-xs text-slate-500 mt-0.5">Native controls + Web Audio chime test.</p>
+            </div>
+            <audio id="demoAudio" controls class="w-full">
+              Your browser does not support the audio element.
+            </audio>
+            <button
+              id="playChimeBtn"
+              type="button"
+              class="w-full py-2 px-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold transition cursor-pointer"
+            >
+              Play Synthesized Chime
+            </button>
+          </div>
+
+          <!-- EMBED -->
+          <div class="tag-demo-box bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col justify-between gap-3">
+            <span class="tag-badge">&lt;embed&gt;</span>
+            <div>
+              <h3 class="text-sm font-semibold text-slate-900">Embedded Object</h3>
+              <p class="text-xs text-slate-500 mt-0.5">SVG/document container via &lt;embed&gt;.</p>
+            </div>
+            <embed
+              src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='140' viewBox='0 0 320 140'%3E%3Crect width='320' height='140' rx='12' fill='%230f172a'/%3E%3Ctext x='160' y='62' fill='%2338bdf8' font-family='sans-serif' font-size='16' font-weight='bold' text-anchor='middle'%3E%3Cembed%3E Preview%3C/text%3E%3Ctext x='160' y='88' fill='%23cbd5e1' font-family='sans-serif' font-size='12' text-anchor='middle'%3ESelf-contained vector resource%3C/text%3E%3C/svg%3E"
+              type="image/svg+xml"
+              class="w-full h-32 rounded-xl border border-slate-200 bg-slate-900"
+            />
+          </div>
+
+          <!-- IFRAME -->
+          <div class="tag-demo-box bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col justify-between gap-3">
+            <span class="tag-badge">&lt;iframe&gt;</span>
+            <div>
+              <h3 class="text-sm font-semibold text-slate-900">Inline Frame</h3>
+              <p class="text-xs text-slate-500 mt-0.5">Sandboxed srcdoc mini-document.</p>
+            </div>
+            <iframe
+              title="Sandboxed HTML Frame"
+              sandbox="allow-scripts"
+              srcdoc="<!DOCTYPE html><html><body style='margin:0;display:flex;align-items:center;justify-content:center;height:100vh;font-family:system-ui;background:#eff6ff;color:#1e3a8a;text-align:center;padding:12px;'><div><strong>&lt;iframe&gt; Active</strong><br/><small>Isolated browsing context</small></div></body></html>"
+              class="w-full h-32 rounded-xl border border-slate-200 bg-blue-50"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- RIGHT COLUMN (4 cols) -->
+    <aside class="lg:col-span-4 space-y-6">
+
+      <!-- INTERACTIVE FORM -->
+      <section id="survey" class="tag-demo-box bg-white rounded-2xl border border-slate-200/90 shadow-sm p-5 sm:p-6">
+        <span class="tag-badge">&lt;form&gt;</span>
+        <h2 class="text-xl font-bold text-slate-900 mb-4">Interactive Form</h2>
+
+        <form id="surveyForm" class="space-y-4">
+          <fieldset class="tag-demo-box border border-slate-200 rounded-xl p-4 space-y-3.5">
+            <span class="tag-badge">&lt;fieldset&gt;</span>
+            <legend class="px-2 text-xs font-bold uppercase tracking-wider text-slate-700">
+              User Survey
+            </legend>
+
+            <div>
+              <label for="fullName" class="block text-xs font-semibold text-slate-700 mb-1">
+                Full Name
+              </label>
+              <input
+                id="fullName"
+                name="fullName"
+                type="text"
+                required
+                placeholder="Alex Rivera"
+                class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
+
+            <div>
+              <label for="birthDate" class="block text-xs font-semibold text-slate-700 mb-1">
+                Birth Date
+              </label>
+              <input
+                id="birthDate"
+                name="birthDate"
+                type="date"
+                class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
+
+            <div class="tag-demo-box">
+              <span class="tag-badge">&lt;datalist&gt;</span>
+              <label for="interestInput" class="block text-xs font-semibold text-slate-700 mb-1">
+                Interests (Autocomplete)
+              </label>
+              <input
+                id="interestInput"
+                name="interest"
+                list="interestOptions"
+                placeholder="Select or type an interest..."
+                class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+              <datalist id="interestOptions">
+                <option value="Web Development"></option>
+                <option value="Graphic Design"></option>
+                <option value="Multimedia"></option>
+                <option value="Accessibility & ARIA"></option>
+              </datalist>
+            </div>
+          </fieldset>
+
+          <button
+            type="submit"
+            class="w-full py-2.5 px-4 rounded-xl bg-blue-600 hover:bg-blue-700 active:scale-[0.99] text-white text-sm font-semibold shadow-sm transition cursor-pointer"
+          >
+            Submit Form
+          </button>
+        </form>
+
+        <div
+          id="formStatus"
+          role="status"
+          aria-live="polite"
+          class="hidden mt-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs p-3"
+        ></div>
+      </section>
+
+      <!-- INTERACTIVE FAQ -->
+      <section id="faq" class="tag-demo-box bg-white rounded-2xl border border-slate-200/90 shadow-sm p-5 sm:p-6 space-y-3">
+        <span class="tag-badge">&lt;details&gt;</span>
+        <h2 class="text-xl font-bold text-slate-900">Interactive FAQ</h2>
+
+        <details class="group rounded-xl border border-slate-200 bg-slate-50 p-3.5" open>
+          <summary class="cursor-pointer text-sm font-semibold text-slate-900 list-none flex items-center justify-between">
+            <span>What is semantic HTML?</span>
+            <span class="text-slate-400 group-open:rotate-180 transition-transform">▾</span>
+          </summary>
+          <p class="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">
+            Semantic HTML uses tags like <code class="font-mono text-blue-700">&lt;article&gt;</code>, <code class="font-mono text-blue-700">&lt;section&gt;</code>, and <code class="font-mono text-blue-700">&lt;nav&gt;</code> to convey meaning to browsers, search engines, and assistive tools.
+          </p>
+        </details>
+
+        <details class="group rounded-xl border border-slate-200 bg-slate-50 p-3.5">
+          <summary class="cursor-pointer text-sm font-semibold text-slate-900 list-none flex items-center justify-between">
+            <span>How do list tags work?</span>
+            <span class="text-slate-400 group-open:rotate-180 transition-transform">▾</span>
+          </summary>
+          <p class="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">
+            Use <code class="font-mono text-blue-700">&lt;ul&gt;</code> for bulleted items and <code class="font-mono text-blue-700">&lt;ol&gt;</code> for numbered sequences, wrapping each item in <code class="font-mono text-blue-700">&lt;li&gt;</code>.
+          </p>
+        </details>
+      </section>
+    </aside>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="tag-demo-box mt-8 bg-slate-950 text-slate-300 border-t border-slate-800">
+    <span class="tag-badge">&lt;footer&gt;</span>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 text-center text-xs sm:text-sm">
+      <p>
+        &copy; 2026 <strong class="text-white">Universal Knowledge Hub</strong> — Designed with
+        <span class="font-mono text-sky-400">&lt;header&gt;</span>,
+        <span class="font-mono text-sky-400">&lt;footer&gt;</span>,
+        <span class="font-mono text-sky-400">&lt;nav&gt;</span>,
+        <span class="font-mono text-sky-400">&lt;section&gt;</span>,
+        <span class="font-mono text-sky-400">&lt;article&gt;</span>,
+        <span class="font-mono text-sky-400">&lt;table&gt;</span>,
+        <span class="font-mono text-sky-400">&lt;audio&gt;</span>,
+        <span class="font-mono text-sky-400">&lt;form&gt;</span>,
+        <span class="font-mono text-sky-400">&lt;datalist&gt;</span>,
+        <span class="font-mono text-sky-400">&lt;embed&gt;</span>,
+        <span class="font-mono text-sky-400">&lt;iframe&gt;</span>,
+        <span class="font-mono text-sky-400">&lt;figure&gt;</span>,
+        <span class="font-mono text-sky-400">&lt;marquee&gt;</span>, lists, and formatting tags.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // Toggle HTML Tag Inspector overlays
+      const toggleBtn = document.getElementById('toggleTagsBtn');
+      if (toggleBtn) {
+        toggleBtn.addEventListener('click', () => {
+          const isActive = document.body.classList.toggle('show-tags');
+          toggleBtn.setAttribute('aria-pressed', String(isActive));
+          toggleBtn.querySelector('span:last-child').textContent =
+            isActive ? 'Inspect HTML Tags: ON' : 'Inspect HTML Tags: OFF';
+        });
+      }
+
+      // Form submission feedback without alert()
+      const surveyForm = document.getElementById('surveyForm');
+      const formStatus = document.getElementById('formStatus');
+      if (surveyForm && formStatus) {
+        surveyForm.addEventListener('submit', (event) => {
+          event.preventDefault();
+          try {
+            const data = new FormData(surveyForm);
+            const name = (data.get('fullName') || 'Learner').toString().trim();
+            const date = (data.get('birthDate') || 'not specified').toString();
+            const interest = (data.get('interest') || 'general HTML').toString().trim() || 'general HTML';
+
+            formStatus.classList.remove('hidden');
+            formStatus.innerHTML =
+              `<strong>Submitted!</strong> Thanks, <span>${escapeHtml(name)}</span> — Birth Date: <span>${escapeHtml(date)}</span>, Interest: <span>${escapeHtml(interest)}</span>.`;
+          } catch (err) {
+            formStatus.classList.remove('hidden');
+            formStatus.textContent = 'Could not process form submission.';
+          }
+        });
+      }
+
+      // Synthesized Web Audio chime for the audio showcase button
+      const playChimeBtn = document.getElementById('playChimeBtn');
+      if (playChimeBtn) {
+        playChimeBtn.addEventListener('click', () => {
+          try {
+            const AudioCtx = window.AudioContext || window.webkitAudioContext;
+            if (!AudioCtx) return;
+            const ctx = new AudioCtx();
+            const notes = [523.25, 659.25, 783.99]; // C5, E5, G5
+            notes.forEach((freq, idx) => {
+              const osc = ctx.createOscillator();
+              const gain = ctx.createGain();
+              osc.type = 'sine';
+              osc.frequency.value = freq;
+              const start = ctx.currentTime + idx * 0.12;
+              gain.gain.setValueAtTime(0.001, start);
+              gain.gain.exponentialRampToValueAtTime(0.12, start + 0.03);
+              gain.gain.exponentialRampToValueAtTime(0.0001, start + 0.45);
+              osc.connect(gain);
+              gain.connect(ctx.destination);
+              osc.start(start);
+              osc.stop(start + 0.48);
+            });
+          } catch (err) {
+            // Ignore blocked audio context errors
+          }
+        });
+      }
+
+      function escapeHtml(str) {
+        return str
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+    })();
+  </script>
+</body>
+</html>
